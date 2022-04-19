@@ -1,1 +1,1 @@
-20/04/2022 - experimenting with Google Cloud Ai
+20/04/2022 - Experimenting with Google Cloud Ai
