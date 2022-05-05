@@ -1,0 +1,1 @@
+04/05/2022 - Using the pdfplumber library to extract data
