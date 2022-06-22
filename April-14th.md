@@ -1,1 +1,0 @@
-14/04/2022 - Extracted key values from pdf using Document AI
