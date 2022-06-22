@@ -1,1 +1,0 @@
-05/04/2022 - Trying out  Google Cloud Document AI
