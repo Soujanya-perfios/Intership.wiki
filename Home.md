@@ -1,4 +1,5 @@
 Internship Project Dairy 2022	
+
 Problem Statement: 
 To parse credit card statement (Transactions & Summary) and give output in a structured format (can be xml, Json, etc.)
 
