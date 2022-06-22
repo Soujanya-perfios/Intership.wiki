@@ -4,41 +4,61 @@ Problem Statement:
 To parse credit card statement (Transactions & Summary) and give output in a structured format (can be xml, Json, etc.)
 
 [21-03-2022] 
+
 Introduction to Parsing:
+
      •	Document parsing refers to the process of evaluating a document's data and extracting valuable information from it.
      •	It might be either organized or unorganized.
      •	For example document parsers could extract data from PDFs, CSV files, and Word documents and save it as a JSON file.
      •	Almost all businesses, such as banks, insurance, and airlines, require document parsing. 
 
 [22-03-2022] 
+
 Explored various tools:
-     1.TABULA: It is an offline application under Massachusetts Institution of Technology which is used to extract the data from the tables and get the output in desired format. Tabula helps to liberate data tables trapped inside PDF files.
 
-     2.JSVINE PDF PLUMBER: It Plumbs a PDF to obtain comprehensive details on each text character, rectangle, and line. Table extraction and visual debugging are further benefits. Works best with computer-generated PDFs as opposed to scanned PDFs. created with pdfminer.six.
+     1.TABULA: It is an offline application under Massachusetts Institution of Technology which is used to extract the data from the tables and get the 
+       output in desired format. Tabula helps to liberate data tables trapped inside PDF files.
 
-    3.(PDF to Text Poppler Utils): A free software utility package called Poppler is used to produce documents in the Portable Document Format (PDF). Poppler has a number of highly helpful capabilities, including the ability to convert PDF files to TXT, allowing users to leverage Foxtrot’s entire algorithm to quickly and accurately extract information from documents. Portable Document Format (PDF) files are converted to plain text using pdftotext.
+     2.JSVINE PDF PLUMBER: It Plumbs a PDF to obtain comprehensive details on each text character, rectangle, and line. Table extraction and visual 
+       debugging are further benefits. Works best with computer-generated PDFs as opposed to scanned PDFs. created with pdfminer.six.
 
-    4.DOC PARSER: Docparser helps to automatically extract data that is trapped in PDF documents and once data is parsed by Docparser, it can be directly download it in the preferred file format (Excel, CSV, JSON, or XML).
+    3.(PDF to Text Poppler Utils): A free software utility package called Poppler is used to produce documents in the Portable Document Format (PDF). 
+      Poppler has a number of highly helpful capabilities, including the ability to convert PDF files to TXT, allowing users to leverage Foxtrot’s entire 
+      algorithm to quickly and accurately extract information from documents. Portable Document Format (PDF) files are converted to plain text using 
+      pdftotext.
+
+    4.DOC PARSER: Docparser helps to automatically extract data that is trapped in PDF documents and once data is parsed by Docparser, it can be directly 
+      download it in the preferred file format (Excel, CSV, JSON, or XML).
 
 
 [23-03-2022] 
+
 Coding Task:
+
    • Used a variety of Python packages to parse the sentences.
+
    • Some of them include pypdf2, pypdf4, pdfminer etc.
 
 [24-03-2022]  
+ 
 Basic Parsing of statements using AWS command line:
+    
     • Understood how AWS Textract command line works.
+
     • Used AWS Textract command line to get the key value/pairs from statements
 
 [25-03-2022] 
-Exploration of TABULA in detail:
+
+ Exploration of TABULA in detail:
+  
    • Understood how TABULA Works.
    • Deployed code to extract the data from tables.
    • Obtained the output in JSON format, but not entirely correct.
 
 [28-03-2022]
+
 Demonstration and Doubt Session:
+
   • Faced some problems while executing different tools.
   • Had a discussion about the outputs obtained for various tools.
   • Was told to explore pdf to text from poppler utils.
