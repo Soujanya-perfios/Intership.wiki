@@ -1,1 +1,0 @@
-24/05/2022 -  Using Amazon Textract to extract data from CC statements
