@@ -1,1 +1,0 @@
-02/05/2022 - Experimenting with Pdfplumber
